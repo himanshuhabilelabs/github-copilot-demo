@@ -4,19 +4,25 @@ app.use(express.json());
 
 // Pure function for discount calculation
 function calculateDiscount(price, percent, cap) {
-  // Calculate discounted price by percent
-  let discounted = price * (1 - percent / 100);
-  // Ensure price does not go below zero
-  discounted = Math.max(0, discounted);
+  // Early exit for 0% discount
+  if (percent === 0) return round2(price);
 
+  // Calculate percent discount
+  let discounted = price * (1 - percent / 100);
+
+  // If cap is provided, apply cap logic
   if (typeof cap === "number") {
-    // Minimum allowed price after applying cap
     const minAllowed = price - cap;
+    // Use the greater of percent discount or cap
     discounted = Math.max(discounted, minAllowed);
   }
 
-  // Round to 2 decimals
-  return Math.round(discounted * 100) / 100;
+  // Clamp to zero and round
+  return round2(Math.max(0, discounted));
+}
+
+function round2(val) {
+  return Math.round((val + Number.EPSILON) * 100) / 100;
 }
 
 app.post("/price", (req, res) => {
