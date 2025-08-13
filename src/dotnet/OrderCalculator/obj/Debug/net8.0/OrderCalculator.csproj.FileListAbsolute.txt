@@ -1,0 +1,12 @@
+/Users/himanshuvyas/projects/guthub-copilot-demo/src/dotnet/OrderCalculator/bin/Debug/net8.0/OrderCalculator.deps.json
+/Users/himanshuvyas/projects/guthub-copilot-demo/src/dotnet/OrderCalculator/bin/Debug/net8.0/OrderCalculator.dll
+/Users/himanshuvyas/projects/guthub-copilot-demo/src/dotnet/OrderCalculator/bin/Debug/net8.0/OrderCalculator.pdb
+/Users/himanshuvyas/projects/guthub-copilot-demo/src/dotnet/OrderCalculator/obj/Debug/net8.0/OrderCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/himanshuvyas/projects/guthub-copilot-demo/src/dotnet/OrderCalculator/obj/Debug/net8.0/OrderCalculator.AssemblyInfoInputs.cache
+/Users/himanshuvyas/projects/guthub-copilot-demo/src/dotnet/OrderCalculator/obj/Debug/net8.0/OrderCalculator.AssemblyInfo.cs
+/Users/himanshuvyas/projects/guthub-copilot-demo/src/dotnet/OrderCalculator/obj/Debug/net8.0/OrderCalculator.csproj.CoreCompileInputs.cache
+/Users/himanshuvyas/projects/guthub-copilot-demo/src/dotnet/OrderCalculator/obj/Debug/net8.0/OrderCalculator.sourcelink.json
+/Users/himanshuvyas/projects/guthub-copilot-demo/src/dotnet/OrderCalculator/obj/Debug/net8.0/OrderCalculator.dll
+/Users/himanshuvyas/projects/guthub-copilot-demo/src/dotnet/OrderCalculator/obj/Debug/net8.0/refint/OrderCalculator.dll
+/Users/himanshuvyas/projects/guthub-copilot-demo/src/dotnet/OrderCalculator/obj/Debug/net8.0/OrderCalculator.pdb
+/Users/himanshuvyas/projects/guthub-copilot-demo/src/dotnet/OrderCalculator/obj/Debug/net8.0/ref/OrderCalculator.dll

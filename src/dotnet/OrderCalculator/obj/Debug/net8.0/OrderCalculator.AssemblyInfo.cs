@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OrderCalculator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+901738a2f7700728a2576d54fe50f0897cb3cad5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8085941f4112cac755ea3b15adc4dea18ee847b9")]
 [assembly: System.Reflection.AssemblyProductAttribute("OrderCalculator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OrderCalculator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
